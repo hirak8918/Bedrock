@@ -47,11 +47,13 @@ Bedrock is a **clean, offline-first productivity app** designed to help you mana
 
 ## 📱 Screenshots
 
-> Screenshots will be added soon.
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/badb5b0e-265c-4e9e-bc0c-5cc812851575" width="280" alt="Home Screen" />
+  <img src="https://github.com/user-attachments/assets/1d25a7a5-951f-45f4-b075-3a66a3286abb" width="280" alt="Tasks Screen" />
+  <img src="https://github.com/user-attachments/assets/12d0be1a-d6c6-460e-aaf6-69c7e0065709" width="280" alt="Stats Screen" />
+</p>
 
-```
-[ <img width="1080" height="2424" alt="Screenshot_20260205_105105" src="https://github.com/user-attachments/assets/badb5b0e-265c-4e9e-bc0c-5cc812851575" />]   [ <img width="1080" height="2424" alt="Screenshot_20260205_105157" src="https://github.com/user-attachments/assets/1d25a7a5-951f-45f4-b075-3a66a3286abb" />]   [ <img width="1080" height="2424" alt="Screenshot_20260205_105208" src="https://github.com/user-attachments/assets/12d0be1a-d6c6-460e-aaf6-69c7e0065709" /> ]
-```
+> Home, Tasks, and Stats screens of the Bedrock app.
 
 ---
 
@@ -119,3 +121,4 @@ GitHub: [https://github.com/hirak8918](https://github.com/hirak8918)
 ---
 
 ⭐ If you like this project, consider starring the repo — it really helps!
+
