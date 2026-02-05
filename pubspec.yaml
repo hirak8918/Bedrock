@@ -1,0 +1,41 @@
+name: bedrock
+description: "A calm, reliable, offline-first productivity application."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.8
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Database - Local SQLite storage for notes and tasks
+  sqflite: ^2.3.0
+  path: ^1.8.3
+  
+  # State Management - Provider for MVVM pattern
+  provider: ^6.1.1
+  
+  # Preferences - Theme and settings storage
+  shared_preferences: ^2.2.2
+  
+  # Utilities
+  uuid: ^4.2.1           # Unique ID generation
+  intl: ^0.18.1          # Date formatting
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.3
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "Assests/icon.jpeg"
+  adaptive_icon_background: "#1E1E2E"
+  adaptive_icon_foreground: "Assests/icon.jpeg"
+
+flutter:
+  uses-material-design: true
