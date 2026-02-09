@@ -33,9 +33,9 @@ dev_dependencies:
 flutter_launcher_icons:
   android: true
   ios: false
-  image_path: "Assests/icon.jpeg"
+  image_path: "Assests/Icon.png"
   adaptive_icon_background: "#1E1E2E"
-  adaptive_icon_foreground: "Assests/icon.jpeg"
+  adaptive_icon_foreground: "Assests/Icon.png"
 
 flutter:
   uses-material-design: true
